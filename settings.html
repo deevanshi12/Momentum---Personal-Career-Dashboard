@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momentum — Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <span class="logo-mark"></span>
+        Momentum
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+      </nav>
+    </aside>
+
+    <section class="dashboard">
+      <p class="dashboard-greeting">Preferences</p>
+      <h1 class="dashboard-heading">Settings</h1>
+
+      <div class="settings-card">
+        <p class="card-title">Your Name</p>
+        <p class="settings-desc">This is what shows up in your dashboard greeting.</p>
+        <div class="settings-row">
+          <input type="text" id="nameInput" class="add-input" placeholder="Enter your name" />
+          <button id="saveNameBtn" class="cta-button settings-btn">Save</button>
+        </div>
+      </div>
+
+      <div class="settings-card danger-zone">
+        <p class="card-title">Reset Progress</p>
+        <p class="settings-desc">This clears all streaks, goals, and tasks across every track. This cannot be undone.</p>
+        <button id="resetBtn" class="danger-btn">Reset All Progress</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="utils.js"></script>
+  <script src="settings.js"></script>
+</body>
+</html>

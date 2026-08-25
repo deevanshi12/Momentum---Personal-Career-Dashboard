@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momentum — Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="dashboard-layout">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <span class="logo-mark"></span>
+        Momentum
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        
+      </nav>
+    </aside>
+
+    <!-- MAIN DASHBOARD CONTENT -->
+    <section class="dashboard">
+      <p class="dashboard-greeting" id="greetingText">Good morning</p>
+      <h1 class="dashboard-heading" id="goalHeading">Loading...</h1>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <span class="stat-value">🔥 <span id="streakValue">0</span></span>
+          <span class="stat-label">Day streak</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="totalValue">0</span>
+          <span class="stat-label">Days logged</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="bestValue">0</span>
+          <span class="stat-label">Best streak</span>
+        </div>
+      </div>
+
+      <div class="content-row">
+        <div class="chart-card">
+          <p class="chart-title">This week</p>
+          <div class="bar-chart" id="barChart">
+            <!-- bars are added here by JavaScript -->
+          </div>
+        </div>
+
+        <div class="goals-card">
+          <p class="card-title">Goals</p>
+          <div class="goals-list" id="goalsList">
+            <!-- goal progress rows are added here by JavaScript -->
+          </div>
+          <div class="add-row">
+            <input type="text" id="newGoalInput" class="add-input" placeholder="Add a goal..." />
+            <button id="addGoalBtn" class="add-btn">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="plan-card">
+        <p class="card-title">Today's Plan</p>
+        <div class="plan-list" id="planList">
+          <!-- checklist items are added here by JavaScript -->
+        </div>
+        <div class="add-row">
+          <input type="text" id="newTaskInput" class="add-input" placeholder="Add a task..." />
+          <button id="addTaskBtn" class="add-btn">+</button>
+        </div>
+      </div>
+
+      <button class="cta-button" id="markDoneBtn">Mark today done</button>
+    </section>
+  </main>
+
+  <script src="utils.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
